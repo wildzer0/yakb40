@@ -1,0 +1,40 @@
+# Place this file in the repository root: ~/dev/yakb40_v1/.gitignore
+# Patterns without a leading "/" or with "**/" match in every subfolder
+# (Hardware/, Case/, Firmware/).
+
+# ── KiCad ─────────────────────────────────────────────
+# Automatic backups and autosave
+*-backups/
+_autosave-*
+\#auto_saved_files\#
+*.bak
+*-bak
+
+# Lock files (created while a file is open)
+*.lck
+~*.lck
+
+# Local caches and per-user view settings
+fp-info-cache
+*.kicad_prl
+
+# Working output folders (regenerate any time; archive release
+# outputs with the git tag instead of committing them here)
+**/production/
+**/outputs/
+
+# ── Obsidian (works wherever the vault is) ────────────
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.obsidian/cache
+**/.trash/
+
+# ── Firmware build output (uncomment what applies) ────
+Firmware/**/build/         # CMake / Zephyr / ESP-IDF
+Firmware/**/*.uf2
+Firmware/**/*.hex
+Firmware/**/*.bin
+
+# ── macOS ─────────────────────────────────────────────
+.DS_Store
+._*

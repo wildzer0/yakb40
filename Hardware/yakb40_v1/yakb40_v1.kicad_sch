@@ -1,0 +1,19 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a600aba4-bac7-4412-9900-0f5359e74b06")
+	(paper "A4")
+	(title_block
+		(title "yakb40")
+		(date "${CURRENT_DATE}")
+		(rev "${REV}")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
