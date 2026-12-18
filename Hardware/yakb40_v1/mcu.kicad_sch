@@ -1,0 +1,110 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "2277cda1-3b33-4f4e-85a1-5467d4301f71")
+	(paper "A4")
+	(title_block
+		(title "yakb40 - MCU Components")
+		(date "2026-12-16")
+		(rev "${REV}")
+	)
+	(lib_symbols)
+	(sheet
+		(at 65.405 22.225)
+		(size 34.29 22.225)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "660081d0-ccc9-4c34-97eb-cde9206f34a8")
+		(property "Sheetname" "Leds"
+			(at 65.405 21.5134 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "leds.kicad_sch"
+			(at 65.405 45.0346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "yakb40_v1"
+				(path "/4e87ed64-a42c-42f0-883c-aeaf111f8f77"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 24.13 21.59)
+		(size 33.02 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6adcc383-0bb2-4f14-8563-e14235001b87")
+		(property "Sheetname" "USB_Power"
+			(at 24.13 20.8784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB_Power.kicad_sch"
+			(at 24.13 45.0346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "yakb40_v1"
+				(path "/4e87ed64-a42c-42f0-883c-aeaf111f8f77"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "2")
+		)
+	)
+)

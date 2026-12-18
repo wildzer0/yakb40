@@ -697,17 +697,34 @@
     "top_level_sheets": [
       {
         "filename": "yakb40_v1.kicad_sch",
-        "name": "yakb40_v1",
+        "name": "Matrix",
         "uuid": "a600aba4-bac7-4412-9900-0f5359e74b06"
+      },
+      {
+        "filename": "mcu.kicad_sch",
+        "name": "MCU Components",
+        "uuid": "4e87ed64-a42c-42f0-883c-aeaf111f8f77"
       }
     ],
-    "used_designators": "D1-48,LED1-2,MX1-48",
+    "used_designators": "#FLG1-4,#PWR1-35,C1-55,D1-48,F1,J1,LED1-48,MX1-48,Q1-2,R1-11,TP1-11,U1-3",
     "variants": []
   },
   "sheets": [
     [
       "a600aba4-bac7-4412-9900-0f5359e74b06",
-      "yakb40_v1"
+      "Matrix"
+    ],
+    [
+      "4e87ed64-a42c-42f0-883c-aeaf111f8f77",
+      "MCU Components"
+    ],
+    [
+      "6adcc383-0bb2-4f14-8563-e14235001b87",
+      "USB_Power"
+    ],
+    [
+      "660081d0-ccc9-4c34-97eb-cde9206f34a8",
+      "Leds"
     ]
   ],
   "text_variables": {
